@@ -2,7 +2,7 @@
 
 import logging
 
-DEFAULT_FORMAT = "%(asctime)s %(levelname)-8s %(name)s: %(message)s"
+DEFAULT_FORMAT = "%(asctime)s %(levelname)-8s %(name)s: %(funcName)s: %(message)s"
 DEFAULT_DATEFMT = "%Y-%m-%d %H:%M:%S"
 
 

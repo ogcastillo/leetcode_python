@@ -1,0 +1,13 @@
+{
+    // Training setup: turn off automatic completion suggestions.
+    // Manual trigger (Ctrl+Space) still works.
+    "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.acceptSuggestionOnEnter": "off",
+    "editor.inlineSuggest.enabled": false,
+    "python.analysis.autoImportCompletions": false
+}
