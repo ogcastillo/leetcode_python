@@ -12,8 +12,7 @@
             "console": "integratedTerminal",
             "env": {
                 "PYTHONPATH": "${workspaceFolder}/src"
-            },
-            "args": "${command:pickArgs}"
+            }
         }
     ]
 }
